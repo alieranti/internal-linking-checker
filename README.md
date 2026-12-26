@@ -4,7 +4,7 @@ An n8n workflow that crawls a blog from its XML sitemap, maps the links between 
 
 Built by Alie Ranti as an SEO automation project.
 
-<!-- Add a canvas screenshot at screenshots/workflow.png and show it here: ![Workflow canvas](screenshots/workflow.png) -->
+![Workflow canvas: form trigger, sitemap crawl, HTML extraction, link analysis and CSV download](workflow.png)
 
 ## Why
 
@@ -100,4 +100,4 @@ Links were concentrated on a few older guides (the top three articles received 2
 ## Files
 
 - `internal-linking-checker.json`: the n8n workflow (import into n8n)
-- `screenshots/`: workflow canvas and sample output
+- `workflow.png`: the workflow canvas
